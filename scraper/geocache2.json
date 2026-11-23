@@ -2212,5 +2212,26 @@
    "lon": 45.3302273
   },
   "approx": false
+ },
+ "?, East slopes of Andes near Satipo, Junín|Junín": {
+  "hit": {
+   "lat": -11.5538237,
+   "lon": -74.1181641
+  },
+  "approx": false
+ },
+ "?, Yanachaga Chemillén NP, Pasco|Pasco": {
+  "hit": {
+   "lat": -10.3881106,
+   "lon": -75.34064
+  },
+  "approx": false
+ },
+ "Yanachaga Chemillén NP, Pasco|Pasco": {
+  "hit": {
+   "lat": -10.3881106,
+   "lon": -75.34064
+  },
+  "approx": false
  }
 }

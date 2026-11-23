@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-16T12:32:26.318084+00:00",
+ "generated": "2026-11-23T14:12:56.661460+00:00",
  "source": "https://www.flickr.com/photos/robertgodden",
  "photographer": "Robert Godden",
  "is_sample": false,
@@ -32,7 +32,7 @@
   {
    "id": "72177720323047313",
    "title": "Peru 2024",
-   "count": 336
+   "count": 340
   },
   {
    "id": "72177720317958776",
@@ -4264,6 +4264,17 @@
    "genus": "Perrhybris",
    "gbifKey": 1919239
   },
+  "Catasticta sp.": {
+   "count": 1,
+   "commonName": "",
+   "kingdom": "Animalia",
+   "phylum": "Arthropoda",
+   "class": "Insecta",
+   "order": "Lepidoptera",
+   "family": "Pieridae",
+   "genus": "Catasticta",
+   "gbifKey": 1919972
+  },
   "Catasticta ctemene": {
    "count": 1,
    "commonName": "",
@@ -4307,6 +4318,17 @@
    "family": "Pieridae",
    "genus": "Catasticta",
    "gbifKey": 1920040
+  },
+  "Leodonta sp.": {
+   "count": 1,
+   "commonName": "",
+   "kingdom": "Animalia",
+   "phylum": "Arthropoda",
+   "class": "Insecta",
+   "order": "Lepidoptera",
+   "family": "Pieridae",
+   "genus": "Leodonta",
+   "gbifKey": 1920594
   },
   "Melete lycimnia": {
    "count": 3,
@@ -4557,6 +4579,15 @@
    "genus": "Chalodeta",
    "order": "Lepidoptera"
   },
+  "Calephelis iris": {
+   "count": 1,
+   "commonName": "",
+   "kingdom": "Animalia",
+   "genus": "Calephelis",
+   "gbifKey": 10324500,
+   "family": "Riodinidae",
+   "order": "Lepidoptera"
+  },
   "Calephelis aymaran": {
    "count": 2,
    "commonName": "",
@@ -4565,6 +4596,17 @@
    "gbifKey": 1936335,
    "family": "Riodinidae",
    "order": "Lepidoptera"
+  },
+  "Detritivora matic": {
+   "count": 1,
+   "commonName": "",
+   "kingdom": "Animalia",
+   "phylum": "Arthropoda",
+   "class": "Insecta",
+   "order": "Lepidoptera",
+   "family": "Riodinidae",
+   "genus": "Detritivora",
+   "gbifKey": 4702489
   },
   "Parcella amarynthina": {
    "count": 4,
@@ -29691,6 +29733,30 @@
    "order": "Lepidoptera"
   },
   {
+   "id": "55667406713",
+   "title": "Catasticta sp, Yanachaga Chemillén NP, Pasco 740m 10/11/2024",
+   "species": "Catasticta sp.",
+   "subspecies": "",
+   "commonName": "",
+   "location": "Yanachaga Chemillén NP, Pasco",
+   "country": "Pasco",
+   "lat": -10.3881106,
+   "lon": -75.34064,
+   "date": "2024-11-10",
+   "year": 2024,
+   "albumId": "72177720323047313",
+   "albumTitle": "Peru 2024",
+   "tags": [],
+   "urlThumb": "https://live.staticflickr.com/65535/55667406713_846189c35d_q.jpg",
+   "urlLarge": "https://live.staticflickr.com/65535/55667406713_3f5a7b6812_h.jpg",
+   "urlOriginal": "https://live.staticflickr.com/65535/55667406713_c0c7f73dc6_o.jpg",
+   "flickrPage": "https://www.flickr.com/photos/186280439@N06/55667406713",
+   "description": "DSC08807",
+   "genus": "Catasticta",
+   "family": "Pieridae",
+   "order": "Lepidoptera"
+  },
+  {
    "id": "54252984362",
    "title": "Catasticta ctemene, Yanachaga Chemillén NP, Pasco, Peru 740m 10/11/2024",
    "species": "Catasticta ctemene",
@@ -29833,6 +29899,30 @@
    "description": "DSC08809",
    "family": "Pieridae",
    "genus": "Catasticta",
+   "order": "Lepidoptera"
+  },
+  {
+   "id": "55667403908",
+   "title": "Leodonta sp, Yanachaga Chemillén NP, Pasco 740m 10/11/2024",
+   "species": "Leodonta sp.",
+   "subspecies": "",
+   "commonName": "",
+   "location": "Yanachaga Chemillén NP, Pasco",
+   "country": "Pasco",
+   "lat": -10.3881106,
+   "lon": -75.34064,
+   "date": "2024-11-10",
+   "year": 2024,
+   "albumId": "72177720323047313",
+   "albumTitle": "Peru 2024",
+   "tags": [],
+   "urlThumb": "https://live.staticflickr.com/65535/55667403908_6cb9b8cf5a_q.jpg",
+   "urlLarge": "https://live.staticflickr.com/65535/55667403908_5d08929aab_h.jpg",
+   "urlOriginal": "https://live.staticflickr.com/65535/55667403908_d61e3d0921_o.jpg",
+   "flickrPage": "https://www.flickr.com/photos/186280439@N06/55667403908",
+   "description": "DSC08953",
+   "genus": "Leodonta",
+   "family": "Pieridae",
    "order": "Lepidoptera"
   },
   {
@@ -31197,6 +31287,30 @@
    "order": "Lepidoptera"
   },
   {
+   "id": "55662896749",
+   "title": "Calephelis iris?, Yanachaga Chemillén NP, Pasco 740m 11/11/2024",
+   "species": "Calephelis iris",
+   "subspecies": "",
+   "commonName": "",
+   "location": "?, Yanachaga Chemillén NP, Pasco",
+   "country": "Pasco",
+   "lat": -10.3881106,
+   "lon": -75.34064,
+   "date": "2024-11-11",
+   "year": 2024,
+   "albumId": "72177720323047313",
+   "albumTitle": "Peru 2024",
+   "tags": [],
+   "urlThumb": "https://live.staticflickr.com/65535/55662896749_835376bf0b_q.jpg",
+   "urlLarge": "https://live.staticflickr.com/65535/55662896749_c3d4469dd5_h.jpg",
+   "urlOriginal": "https://live.staticflickr.com/65535/55662896749_71f6067aae_o.jpg",
+   "flickrPage": "https://www.flickr.com/photos/186280439@N06/55662896749",
+   "description": "DSC09239",
+   "family": "Riodinidae",
+   "genus": "Calephelis",
+   "order": "Lepidoptera"
+  },
+  {
    "id": "54257224798",
    "title": "Calephelis aymaran, East slopes of Andes near Satipo, Junín, Peru 1200m 07/11/2024",
    "species": "Calephelis aymaran",
@@ -31223,6 +31337,30 @@
    "description": "DSC08634",
    "family": "Riodinidae",
    "genus": "Calephelis",
+   "order": "Lepidoptera"
+  },
+  {
+   "id": "55662839533",
+   "title": "Detritivora matic?, East slopes of Andes near Satipo, Junín 740m 15/11/2024",
+   "species": "Detritivora matic",
+   "subspecies": "",
+   "commonName": "",
+   "location": "?, East slopes of Andes near Satipo, Junín",
+   "country": "Junín",
+   "lat": -11.5538237,
+   "lon": -74.1181641,
+   "date": "2024-11-15",
+   "year": 2024,
+   "albumId": "72177720323047313",
+   "albumTitle": "Peru 2024",
+   "tags": [],
+   "urlThumb": "https://live.staticflickr.com/65535/55662839533_9f120601c8_q.jpg",
+   "urlLarge": "https://live.staticflickr.com/65535/55662839533_2c02125fcc_h.jpg",
+   "urlOriginal": "https://live.staticflickr.com/65535/55662839533_66006d1ea2_o.jpg",
+   "flickrPage": "https://www.flickr.com/photos/186280439@N06/55662839533",
+   "description": "DSC09850",
+   "family": "Riodinidae",
+   "genus": "Detritivora",
    "order": "Lepidoptera"
   },
   {

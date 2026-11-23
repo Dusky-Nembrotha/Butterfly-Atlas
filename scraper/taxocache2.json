@@ -10986,5 +10986,41 @@
    "source": "genus"
   },
   "reason": "genus"
+ },
+ "Calephelis iris": {
+  "result": {
+   "family": "Riodinidae",
+   "genus": "Calephelis",
+   "order": "Lepidoptera",
+   "source": "search"
+  },
+  "reason": "resolved via species search"
+ },
+ "Catasticta sp.": {
+  "result": {
+   "family": "Pieridae",
+   "genus": "Catasticta",
+   "order": "Lepidoptera",
+   "source": "genus"
+  },
+  "reason": "genus"
+ },
+ "Detritivora matic": {
+  "result": {
+   "family": "Riodinidae",
+   "genus": "Detritivora",
+   "order": "Lepidoptera",
+   "source": "genus"
+  },
+  "reason": "genus"
+ },
+ "Leodonta sp.": {
+  "result": {
+   "family": "Pieridae",
+   "genus": "Leodonta",
+   "order": "Lepidoptera",
+   "source": "genus"
+  },
+  "reason": "genus"
  }
 }
