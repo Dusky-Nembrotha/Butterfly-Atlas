@@ -2233,5 +2233,12 @@
    "lon": -75.34064
   },
   "approx": false
+ },
+ "?, East slopes of Andes near Oxapampa, Junín|Junín": {
+  "hit": {
+   "lat": -10.9192357,
+   "lon": -76.0552347
+  },
+  "approx": false
  }
 }

@@ -11022,5 +11022,41 @@
    "source": "genus"
   },
   "reason": "genus"
+ },
+ "Calycopis lerbela": {
+  "result": {
+   "family": "Lycaenidae",
+   "genus": "Calycopis",
+   "order": "Lepidoptera",
+   "source": "genus"
+  },
+  "reason": "genus"
+ },
+ "Chorinea gratiosa": {
+  "result": {
+   "family": "Riodinidae",
+   "genus": "Chorinea",
+   "order": "Lepidoptera",
+   "source": "search"
+  },
+  "reason": "resolved via species search"
+ },
+ "Chorinea octauius": {
+  "result": {
+   "family": "Riodinidae",
+   "genus": "Chorinea",
+   "order": "Lepidoptera",
+   "source": "search"
+  },
+  "reason": "resolved via species search"
+ },
+ "Cyanophrys pseudolongula": {
+  "result": {
+   "family": "Lycaenidae",
+   "genus": "Cyanophrys",
+   "order": "Lepidoptera",
+   "source": "genus"
+  },
+  "reason": "genus"
  }
 }
