@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T14:53:28.155146+00:00",
+ "generated": "2026-12-14T20:34:22.153952+00:00",
  "source": "https://www.flickr.com/photos/robertgodden",
  "photographer": "Robert Godden",
  "is_sample": false,
@@ -2753,7 +2753,7 @@
    "gbifKey": 1944421
   },
   "Mylon maimon": {
-   "count": 4,
+   "count": 3,
    "commonName": "",
    "kingdom": "Animalia",
    "phylum": "Arthropoda",
@@ -6131,6 +6131,17 @@
    "genus": "Mylon",
    "gbifKey": 1949665
   },
+  "Mylon ander": {
+   "count": 1,
+   "commonName": "",
+   "kingdom": "Animalia",
+   "phylum": "Arthropoda",
+   "class": "Insecta",
+   "order": "Lepidoptera",
+   "family": "Hesperiidae",
+   "genus": "Mylon",
+   "gbifKey": 1949655
+  },
   "Timochares trifasciata": {
    "count": 1,
    "commonName": "",
@@ -6197,7 +6208,7 @@
    "genus": "Aethilla",
    "gbifKey": 1945486
   },
-  "Zera phila": {
+  "Zera nolckeni": {
    "count": 1,
    "commonName": "",
    "kingdom": "Animalia",
@@ -6206,7 +6217,7 @@
    "order": "Lepidoptera",
    "family": "Hesperiidae",
    "genus": "Zera",
-   "gbifKey": 1943649
+   "gbifKey": 1943636
   },
   "Xenophanes tryxus": {
    "count": 2,
@@ -38059,8 +38070,8 @@
   },
   {
    "id": "54253230154",
-   "title": "Mylon maimon, East slopes of Andes near Satipo, Junín, Peru 650m 06/11/2024",
-   "species": "Mylon maimon",
+   "title": "Mylon ander, East slopes of Andes near Satipo, Junín, Peru 650m 06/11/2024",
+   "species": "Mylon ander",
    "subspecies": "",
    "commonName": "",
    "location": "East slopes of Andes near Satipo, Junín, Peru",
@@ -38262,8 +38273,8 @@
   },
   {
    "id": "54255191126",
-   "title": "Zera phila, Yanachaga Chemillén NP, Pasco, Peru 740m 13/11/2024",
-   "species": "Zera phila",
+   "title": "Zera nolckeni, Yanachaga Chemillén NP, Pasco, Peru 740m 13/11/2024",
+   "species": "Zera nolckeni",
    "subspecies": "",
    "commonName": "",
    "location": "Yanachaga Chemillén NP, Pasco, Peru",
